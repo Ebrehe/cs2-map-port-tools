@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+pipeline/config.sh
+*.log
+*.bak
+*.bak_*
